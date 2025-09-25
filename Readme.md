@@ -1,0 +1,2 @@
+Financial modelling & scenario analysis for GIZ donor-compliant field missions (ProForêt).
+Built a reproducible Python + Excel pipeline to parse the Terms of Reference, standardize rates and travel rules, model honoraria vs per-diem, test logistics scenarios (vehicles, km vs rental), and produce donor-ready Excel dashboards and consolidated PDF reports. Key result (example): consolidated budget ≈ 88.7M FCFA with breakdown — Honoraires 43.4M (≈49%), Per-diem & Hébergement 12.2M (≈13.8%), Transport 33.1M (≈37.3%). (Source: project budget & ToR)
